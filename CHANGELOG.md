@@ -2,6 +2,25 @@
 
 Changelog of rimfrost-adapter-arbetsgivare.
 
+## 1.2.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([c21fd](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/c21fdabd942826a) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2 ([b85ea](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/b85eadbead4b430) renovate[bot])  
+-  **deps**  update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0 ([cf2f7](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/cf2f7009cdced96) renovate[bot])  
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.1.2 ([a64e3](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/a64e3c431af7cc0) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([2315e](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/2315e20550661ec) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([fae06](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/fae064a07e29f12) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([b5248](https://github.com/Forsakringskassan/rimfrost-adapter-arbetsgivare/commit/b5248f99b82ddf5) renovate[bot])  
+## rimfrost-1_3 (2026-11-18)
+
 ## 1.1.8 (2026-11-18)
 
 ### Bug Fixes
